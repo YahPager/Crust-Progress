@@ -38,7 +38,7 @@ Verified on Windows x64 for selected subsets:
 - **Developer tools:** a formatter, a language server and editor integration.
 
 <p align="center">
-  <img src="assets/progress/crust-native-interfaces.svg" alt="Selected interfaces verified on Windows x64: Crust calls C, C++, Rust and C#, and each calls Crust. Java, JavaScript and Python are planned." width="720">
+  <img src="assets/progress/crust-native-interfaces.svg" alt="Selected interfaces verified on Windows x64: Crust calls C, C++, Rust and C#, and each calls Crust. Java, JavaScript, Python and SQL are planned." width="720">
 </p>
 
 These results cover limited subsets and environments. They do not establish
@@ -52,9 +52,9 @@ See the [progress journal](PROGRESS.md) for dated milestones.
 
 ## What's next
 
-Next come declarative macros and async I/O, a broader standard library,
-richer tooling, more platforms, and Java, JavaScript and Python
-interoperability.
+Next come declarative macros and async I/O, a broader standard library with
+SQL database access and compile-time checked queries, richer tooling, more
+platforms, and Java, JavaScript and Python interoperability.
 Performance work resumes after these features land. Live radio hardware has
 not started, and a public release remains a separate later step. See the [roadmap](ROADMAP.md). No
 release date is announced.
