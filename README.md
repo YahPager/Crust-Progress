@@ -6,7 +6,7 @@
 
 I'm building Crust, an experimental native systems language with C-style syntax
 and `.cru` source files. The goal is a general-purpose language that works well
-with existing C, C++, and Rust libraries.
+with existing C, C++, Rust and C# libraries.
 
 This is the public development journal: what works, what has been checked, and
 what still needs work. **Windows x64 is the supported target.** Implementation
@@ -22,7 +22,13 @@ Verified on Windows x64 for selected subsets:
 
 - **Native programs and libraries:** ahead-of-time compilation by default, with
   optional JIT execution.
-- **C, C++, and Rust interoperability** in both directions.
+- **C, C++, Rust and C# interoperability** in both directions.
+- **Modern language features:** type inference for generic calls, generic
+  methods, overloading, closures, borrowed data in user types, interface
+  objects, user-defined destructors, compile-time constants and C-compatible
+  data layouts.
+- **Windows Hypervisor Platform access** for running small virtual machines
+  from Crust programs.
 - **Owned data and reusable libraries:** records, generics, collections, UTF-8
   text, formatting, JSON, files, clocks and TCP.
 - **Concurrency:** threads, shared ownership, atomics, locks, channels and
@@ -32,7 +38,7 @@ Verified on Windows x64 for selected subsets:
 - **Developer tools:** a formatter, a language server and editor integration.
 
 <p align="center">
-  <img src="assets/progress/crust-native-interfaces.svg" alt="Selected interfaces verified on Windows x64: Crust calls C, C++ and Rust, and each calls Crust." width="720">
+  <img src="assets/progress/crust-native-interfaces.svg" alt="Selected interfaces verified on Windows x64: Crust calls C, C++, Rust and C#, and each calls Crust. Java, JavaScript and Python are planned." width="720">
 </p>
 
 These results cover limited subsets and environments. They do not establish
@@ -40,13 +46,17 @@ unrestricted library compatibility or a finished language.
 
 ## Latest checked progress
 
-**November 5, 2026:** SDR: The Works v3 prepared playback checks passed.
+**December 17, 2026:** Closures, interface objects, destructors, compile-time
+constants and C-compatible layouts verified on Windows x64.
 See the [progress journal](PROGRESS.md) for dated milestones.
 
 ## What's next
 
-Performance work continues. Live radio hardware has not started, and a public
-release remains a separate later step. See the [roadmap](ROADMAP.md). No
+Next come declarative macros and async I/O, a broader standard library,
+richer tooling, more platforms, and Java, JavaScript and Python
+interoperability.
+Performance work resumes after these features land. Live radio hardware has
+not started, and a public release remains a separate later step. See the [roadmap](ROADMAP.md). No
 release date is announced.
 
 ## SDR: The Works v3

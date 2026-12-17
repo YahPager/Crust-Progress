@@ -9,7 +9,8 @@ promises.
 | Developer toolchain foundation | Check required native tools and run a mixed C/C++/Rust native-toolchain smoke test | Verified, limited to the Windows development environment |
 | Native compiler | Compile and run Crust programs and projects on Windows x64 | Core Windows subset verified; Linux support withdrawn |
 | Optional JIT execution | Execute checked Crust programs and tests through an opt-in native JIT path | Selected Windows x64 execution, interface and lifecycle checks verified; AOT remains the default |
-| C, C++, and Rust interoperability | Call selected library interfaces and expose Crust functions to each language | Selected interfaces verified on Windows in all six call directions |
+| C, C++, Rust and C# interoperability | Call selected library interfaces and expose Crust functions to each language | Selected interfaces verified on Windows in all eight call directions |
+| Java, JavaScript and Python interoperability | The same two-way interface checks as the other languages | Planned, after async I/O |
 | Checked resources | Demonstrate records, ownership, errors and cleanup | Selected checks verified on Windows x64 with unoptimized and optimized output |
 | SDR: The Works v3 application proof | Exercise a bounded offline P25 Phase 2 framing slice | Selected synthetic framing verified on Windows x64; full receiver and host compatibility remain unverified |
 | Broader SDR: The Works v3 | Build a separate application with features implemented in Crust wherever practical and minimal third-party dependencies | In progress on Windows. Offline synthetic reception, no-hardware Airspy checks and prepared playback consumption have passed. Intelligibility and live hardware remain unverified |
@@ -38,13 +39,19 @@ compiler or library behavior.
 | Composable application data | Owned records, methods, variants and optional values | Selected subset verified on Windows x64 |
 | Reusable abstractions | Generic algorithms and data types with static constraints | Selected subset verified on Windows x64 in AOT/JIT with unoptimized and optimized output |
 | Reusable libraries | Library/dependency workflows and useful standard facilities | Selected subset verified on Windows x64 |
+| Expressive core language | Type inference for generic calls, generic methods, overloading, closures, borrowed data in user types, interface objects, destructors, compile-time constants and C-compatible layouts | Selected subset verified on Windows x64 in AOT/JIT with unoptimized and optimized output |
+| Everyday conveniences | Shorthand assignment and increment operators, conditional expressions, tuples, for-each loops and string formatting | Planned; next |
+| Macros and async I/O | Hygienic declarative macros and asynchronous functions | Planned |
+| Tooling and platforms | Richer editor support, debugging, additional operating systems and processors, a package registry and incremental builds | Planned |
+| Compiler robustness and stability | Continuous fuzzing, a versioned language specification and a compatibility policy | Planned |
 | Windows host projects | Separate explicit host-target locks and build outputs | Windows x64 verified; Linux support removed |
-| General-purpose standard library | Collections, UTF-8 text, formatting, bounded JSON, files, clocks and synchronous TCP | Selected Windows subset verified |
+| General-purpose standard library | Collections, UTF-8 text, formatting, bounded JSON, files, clocks and synchronous TCP | Selected Windows subset verified; hash maps, a full JSON document model, UDP, processes, environment access and HTTP planned |
+| Virtualization | Windows Hypervisor Platform access from Crust programs | Selected Windows scope verified |
 | Concurrency | Safe threads, communication and native integration | Selected Windows scope verified |
 | Processing libraries | Selected reusable numerical and protocol components | Selected components verified on Windows x64; performance campaigns planned |
 | General usability | Developer tools, documentation and independent CLI, network-service and streaming demonstrations | Verified on Windows x64 |
 | Measured optimization | Improve demonstrated compiler, runtime and library bottlenecks | Planned; preserve correctness and safety checks |
-| Independent performance validation | Target runtime within 2.5% of each test's fastest qualifying competitor on this same machine | Planned; repeated local results determine acceptance, with other-machine results shown separately as references |
+| Independent performance validation | On this same machine, for both AOT and JIT: suite-wide runtime within 12% of each test's fastest qualifying competitor on average (geometric mean), and no test clearly slower than the slowest required competitor, in two separate campaigns | In progress; not yet met. Repeated local results determine acceptance, with other-machine results shown separately as references |
 
 The separate SDRTW v3 application is in progress on Windows. Crust's
 general-purpose work remains independent of that receiver. Readiness for

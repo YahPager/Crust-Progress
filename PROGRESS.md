@@ -4,6 +4,14 @@ Dated milestones, newest first. Implementation, detailed technical
 descriptions, evidence and binaries remain private. Earlier Fedora results
 are historical: Linux support was withdrawn on October 31, 2026.
 
+- **December 17, 2026** — General-purpose language roadmap extended
+- **December 17, 2026** — User-defined destructors, compile-time constants and C-compatible layouts verified on Windows
+- **December 17, 2026** — Interface objects, mixed-type collections and boxed closures verified on Windows
+- **December 16, 2026** — Borrowed data in user-defined types verified on Windows
+- **December 16, 2026** — Closures verified on Windows
+- **December 16, 2026** — Generic type inference, generic methods and overloading verified on Windows
+- **December 14, 2026** — Windows Hypervisor Platform access verified
+- **December 11, 2026** — C# interoperability verified on Windows in both directions
 - **November 5, 2026** — SDRTW v3 prepared playback checks passed
 - **November 1, 2026** — General usability tools and demonstrations verified
 - **November 1, 2026** — Application and tooling checkpoint
