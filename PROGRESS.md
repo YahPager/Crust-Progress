@@ -4,6 +4,8 @@ Dated milestones, newest first. Implementation, detailed technical
 descriptions, evidence and binaries remain private. Earlier Fedora results
 are historical: Linux support was withdrawn on October 31, 2026.
 
+- **December 18, 2026** — Hygienic and exported macros verified on Windows: pattern cases, fragments, repetitions, hygiene and cross-module calls
+- **December 18, 2026** — Async task core and file I/O implemented on Windows: async functions, tasks, fiber executor, cooperative cancellation and completion-port file operations; acceptance tests pass, async TCP planned
 - **December 17, 2026** — Everyday conveniences verified on Windows: shorthand operators, conditional expressions, tuples, for-each loops and checked string formatting
 - **December 17, 2026** — General-purpose language roadmap extended
 - **December 17, 2026** — User-defined destructors, compile-time constants and C-compatible layouts verified on Windows
