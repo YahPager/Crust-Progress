@@ -4,6 +4,7 @@ Dated milestones, newest first. Implementation, detailed technical
 descriptions, evidence and binaries remain private. Earlier Fedora results
 are historical: Linux support was withdrawn on October 31, 2026.
 
+- **December 17, 2026** — Everyday conveniences verified on Windows: shorthand operators, conditional expressions, tuples, for-each loops and checked string formatting
 - **December 17, 2026** — General-purpose language roadmap extended
 - **December 17, 2026** — User-defined destructors, compile-time constants and C-compatible layouts verified on Windows
 - **December 17, 2026** — Interface objects, mixed-type collections and boxed closures verified on Windows

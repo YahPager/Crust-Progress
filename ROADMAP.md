@@ -41,8 +41,8 @@ compiler or library behavior.
 | Reusable abstractions | Generic algorithms and data types with static constraints | Selected subset verified on Windows x64 in AOT/JIT with unoptimized and optimized output |
 | Reusable libraries | Library/dependency workflows and useful standard facilities | Selected subset verified on Windows x64 |
 | Expressive core language | Type inference for generic calls, generic methods, overloading, closures, borrowed data in user types, interface objects, destructors, compile-time constants and C-compatible layouts | Selected subset verified on Windows x64 in AOT/JIT with unoptimized and optimized output |
-| Everyday conveniences | Shorthand assignment and increment operators, conditional expressions, tuples, for-each loops and string formatting | Planned; next |
-| Macros and async I/O | Hygienic declarative macros and asynchronous functions | Planned |
+| Everyday conveniences | Shorthand assignment and increment operators, conditional expressions, tuples, for-each loops and checked string formatting | Verified on Windows x64 in AOT/JIT with unoptimized and optimized output |
+| Macros and async I/O | Hygienic declarative macros and asynchronous functions | Planned; next |
 | Tooling and platforms | Richer editor support, debugging, additional operating systems and processors, a package registry and incremental builds | Planned |
 | Compiler robustness and stability | Continuous fuzzing, a versioned language specification and a compatibility policy | Planned |
 | Windows host projects | Separate explicit host-target locks and build outputs | Windows x64 verified; Linux support removed |

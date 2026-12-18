@@ -25,8 +25,9 @@ Verified on Windows x64 for selected subsets:
 - **C, C++, Rust and C# interoperability** in both directions.
 - **Modern language features:** type inference for generic calls, generic
   methods, overloading, closures, borrowed data in user types, interface
-  objects, user-defined destructors, compile-time constants and C-compatible
-  data layouts.
+  objects, user-defined destructors, compile-time constants, C-compatible
+  data layouts, conditional expressions, tuples, for-each loops and checked
+  string formatting.
 - **Windows Hypervisor Platform access** for running small virtual machines
   from Crust programs.
 - **Owned data and reusable libraries:** records, generics, collections, UTF-8
@@ -46,8 +47,9 @@ unrestricted library compatibility or a finished language.
 
 ## Latest checked progress
 
-**December 17, 2026:** Closures, interface objects, destructors, compile-time
-constants and C-compatible layouts verified on Windows x64.
+**December 17, 2026:** Everyday conveniences (shorthand operators, conditional
+expressions, tuples, for-each loops and checked string formatting) verified on
+Windows x64.
 See the [progress journal](PROGRESS.md) for dated milestones.
 
 ## What's next
