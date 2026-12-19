@@ -15,7 +15,7 @@ promises.
 | Checked resources | Demonstrate records, ownership, errors and cleanup | Selected checks verified on Windows x64 with unoptimized and optimized output |
 | SDR: The Works v3 application proof | Exercise a bounded offline P25 Phase 2 framing slice | Selected synthetic framing verified on Windows x64; full receiver and host compatibility remain unverified |
 | Broader SDR: The Works v3 | Build a separate application with features implemented in Crust wherever practical and minimal third-party dependencies | In progress on Windows. Offline synthetic reception, no-hardware Airspy checks and prepared playback consumption have passed. Intelligibility and live hardware remain unverified |
-| SDR: The Works v1 | Rebuild the unreleased v1 receiver fresh in Crust, with one third-party library (the voice decoder) and operating-system interfaces for hardware and audio | Started on Windows x64. Project scaffold and build/test gates verified; receiver features not yet implemented |
+| SDR: The Works v1 | Rebuild the unreleased v1 receiver fresh in Crust, with one third-party library (the voice decoder) and operating-system interfaces for hardware and audio | In progress on Windows x64. Signal processing and error correction verified offline on synthetic signals; framing, voice, hardware and live testing not yet done |
 | Private prerelease | Verify the compiler and application proof in a clean Windows environment | Planned |
 
 The interoperability and resource results are limited to selected synthetic

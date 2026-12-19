@@ -78,8 +78,9 @@ general-purpose development stays independent of the receiver.
 ## SDR: The Works v1
 
 The unreleased v1 receiver is being rebuilt from scratch in Crust on Windows x64,
-using v3 as the behavioral reference. Only the project scaffold and its build and
-test gates are verified so far; no receiver feature works yet.
+using v3 as the behavioral reference. Its signal processing and error correction
+are written in Crust and verified offline on synthetic signals. Framing, voice,
+hardware and live-radio testing are not done yet.
 
 ## Measured comparisons across languages
 
