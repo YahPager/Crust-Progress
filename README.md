@@ -56,15 +56,16 @@ unrestricted library compatibility or a finished language.
 
 ## Latest checked progress
 
-**December 19, 2026:** SQLite calling Crust verified on Windows x64: scalar,
-aggregate and table functions registered from Crust code.
+**December 19, 2026:** Incremental builds verified on Windows x64: after a
+one-module edit, unoptimized rebuilds reuse unchanged work and match a clean
+build byte for byte.
 See the [progress journal](PROGRESS.md) for dated milestones.
 
 ## What's next
 
-Next come incremental builds, a verified debugger session and other operating
-systems. The performance target is still open. Live radio hardware has not
-started, and a public release remains a separate later step. See the
+Next come a verified debugger session and other operating systems. The
+performance target is still open. Live radio hardware has not started, and a
+public release remains a separate later step. See the
 [roadmap](ROADMAP.md). No release date is announced.
 
 ## SDR: The Works v3

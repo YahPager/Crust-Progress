@@ -4,6 +4,7 @@ Dated milestones, newest first. Implementation, detailed technical
 descriptions, evidence and binaries remain private. Earlier Fedora results
 are historical: Linux support was withdrawn on October 31, 2026.
 
+- **December 19, 2026** — Incremental builds verified on Windows x64: after a one-module edit, unoptimized rebuilds reuse unchanged work and match a clean build byte for byte
 - **December 19, 2026** — SQLite calling Crust verified on Windows x64: scalar, aggregate and table functions registered from Crust code
 - **December 18, 2026** — Java, JavaScript and Python interoperability verified on Windows x64 for scalars, spans, failures and cleanup, ahead-of-time only
 - **December 18, 2026** — Editor hover, references, rename and member completion verified on Windows
