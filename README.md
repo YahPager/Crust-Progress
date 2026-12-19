@@ -36,8 +36,9 @@ Verified on Windows x64 for selected subsets:
 - **Owned data and reusable libraries:** records, generics, collections, UTF-8
   text, formatting, JSON, files, clocks, TCP, hash maps, UDP, processes,
   environment access and HTTP.
-- **SQL:** embedded SQLite, compile-time checked queries, SQL-callable Crust
-  functions, and a PostgreSQL client checked against a local stand-in.
+- **SQL:** embedded SQLite, compile-time checked queries, Crust scalar,
+  aggregate and table functions called from SQLite, and a PostgreSQL client
+  checked against a local stand-in.
 - **A local package registry** with exact versions.
 - **Concurrency:** threads, shared ownership, atomics, locks, channels and
   native callbacks.
@@ -55,8 +56,8 @@ unrestricted library compatibility or a finished language.
 
 ## Latest checked progress
 
-**December 18, 2026:** Java, JavaScript and Python interoperability verified
-on Windows x64 for scalars, spans, failures and cleanup, ahead-of-time only.
+**December 19, 2026:** SQLite calling Crust verified on Windows x64: scalar,
+aggregate and table functions registered from Crust code.
 See the [progress journal](PROGRESS.md) for dated milestones.
 
 ## What's next
