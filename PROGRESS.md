@@ -4,6 +4,7 @@ Dated milestones, newest first. Implementation, detailed technical
 descriptions, evidence and binaries remain private. Earlier Fedora results
 are historical: Linux support was withdrawn on October 31, 2026.
 
+- **December 19, 2026** — SDRTW v1 started as a fresh Crust build on Windows x64: project, build and test gates verified; no receiver function yet
 - **December 19, 2026** — PostgreSQL calling Crust verified on Windows x64 against a live local server
 - **December 19, 2026** — Incremental builds verified on Windows x64: after a one-module edit, unoptimized rebuilds reuse unchanged work and match a clean build byte for byte
 - **December 19, 2026** — SQLite calling Crust verified on Windows x64: scalar, aggregate and table functions registered from Crust code

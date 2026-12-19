@@ -75,6 +75,12 @@ checks with synthetic inputs have passed. Live hardware, a complete receiver
 and field voice or security correctness remain unverified. Crust's
 general-purpose development stays independent of the receiver.
 
+## SDR: The Works v1
+
+The unreleased v1 receiver is being rebuilt from scratch in Crust on Windows x64,
+using v3 as the behavioral reference. Only the project scaffold and its build and
+test gates are verified so far; no receiver feature works yet.
+
 ## Measured comparisons across languages
 
 The published benchmark results are mixed. Several workloads remain behind C.
