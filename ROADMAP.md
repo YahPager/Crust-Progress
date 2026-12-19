@@ -10,8 +10,8 @@ promises.
 | Native compiler | Compile and run Crust programs and projects on Windows x64 | Core Windows subset verified; Linux support withdrawn |
 | Optional JIT execution | Execute checked Crust programs and tests through an opt-in native JIT path | Selected Windows x64 execution, interface and lifecycle checks verified; AOT remains the default |
 | C, C++, Rust and C# interoperability | Call selected library interfaces and expose Crust functions to each language | Selected interfaces verified on Windows in all eight call directions |
-| Java, JavaScript and Python interoperability | The same two-way interface checks as the other languages | Planned, after async I/O |
-| SQL databases | Database access from Crust, compile-time checked queries and Crust functions callable from SQL | Planned |
+| Java, JavaScript and Python interoperability | The same two-way interface checks as the other languages | Selected scalar and span checks verified on Windows x64, ahead-of-time only |
+| SQL databases | Database access from Crust, compile-time checked queries and Crust functions callable from SQL | Verified on Windows x64 for embedded SQLite and a PostgreSQL client against a local stand-in; no live server |
 | Checked resources | Demonstrate records, ownership, errors and cleanup | Selected checks verified on Windows x64 with unoptimized and optimized output |
 | SDR: The Works v3 application proof | Exercise a bounded offline P25 Phase 2 framing slice | Selected synthetic framing verified on Windows x64; full receiver and host compatibility remain unverified |
 | Broader SDR: The Works v3 | Build a separate application with features implemented in Crust wherever practical and minimal third-party dependencies | In progress on Windows. Offline synthetic reception, no-hardware Airspy checks and prepared playback consumption have passed. Intelligibility and live hardware remain unverified |
@@ -42,11 +42,11 @@ compiler or library behavior.
 | Reusable libraries | Library/dependency workflows and useful standard facilities | Selected subset verified on Windows x64 |
 | Expressive core language | Type inference for generic calls, generic methods, overloading, closures, borrowed data in user types, interface objects, destructors, compile-time constants and C-compatible layouts | Selected subset verified on Windows x64 in AOT/JIT with unoptimized and optimized output |
 | Everyday conveniences | Shorthand assignment and increment operators, conditional expressions, tuples, for-each loops and checked string formatting | Verified on Windows x64 in AOT/JIT with unoptimized and optimized output |
-| Macros and async I/O | Hygienic declarative macros and asynchronous functions | Macros verified on Windows x64 in AOT/JIT with unoptimized and optimized output; async core and file I/O implemented, acceptance tests pass; async TCP planned |
-| Tooling and platforms | Richer editor support, debugging, additional operating systems and processors, a package registry and incremental builds | Planned |
+| Macros and async I/O | Hygienic declarative macros and asynchronous functions | Macros, async core, file I/O and TCP verified on Windows x64 in AOT and JIT, with unoptimized and optimized output |
+| Tooling and platforms | Richer editor support, debugging, additional operating systems and processors, a package registry and incremental builds | Editor hover, references, rename and member completion verified. A local exact-version package registry verified on Windows x64. Debugging, other operating systems and incremental builds remain planned |
 | Compiler robustness and stability | Continuous fuzzing, a versioned language specification and a compatibility policy | Planned |
 | Windows host projects | Separate explicit host-target locks and build outputs | Windows x64 verified; Linux support removed |
-| General-purpose standard library | Collections, UTF-8 text, formatting, bounded JSON, files, clocks and synchronous TCP | Selected Windows subset verified; hash maps, a full JSON document model, UDP, processes, environment access, HTTP and SQL database access planned |
+| General-purpose standard library | Collections, UTF-8 text, formatting, bounded JSON, files, clocks and synchronous TCP | Selected Windows subset verified, including hash maps, a JSON document, UDP, processes, environment access and HTTP |
 | Virtualization | Windows Hypervisor Platform access from Crust programs | Selected Windows scope verified |
 | Concurrency | Safe threads, communication and native integration | Selected Windows scope verified |
 | Processing libraries | Selected reusable numerical and protocol components | Selected components verified on Windows x64; performance campaigns planned |

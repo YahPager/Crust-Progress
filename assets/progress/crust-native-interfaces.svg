@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="480" viewBox="0 0 1200 480" role="img" aria-labelledby="title description">
   <title id="title">Crust and other languages</title>
-  <desc id="description">Selected interfaces are verified in all eight call directions between Crust and C, C++, Rust and C# on Windows x64. Java, JavaScript, Python and SQL support is planned and not yet verified. This is a capability diagram, not a performance comparison.</desc>
+  <desc id="description">Selected interfaces are verified in both directions between Crust and C, C++, Rust and C# on Windows x64, including records and owned resources. Java, JavaScript and Python are verified for scalars and spans, ahead-of-time only. SQL access is verified for embedded SQLite and a local PostgreSQL stand-in. This is a capability diagram, not a performance comparison.</desc>
   <rect width="1200" height="480" rx="20" fill="#10171d"/>
   <g font-family="Segoe UI, Arial, sans-serif" fill="#f0f3f6">
     <text x="48" y="53" font-size="20" letter-spacing="2" fill="#e99459">LANGUAGE INTERFACES · WINDOWS X64</text>
@@ -12,7 +12,7 @@
       <rect x="800" y="140" width="160" height="60" rx="10"/>
       <rect x="990" y="140" width="160" height="60" rx="10"/>
     </g>
-    <g fill="#141d24" stroke="#43515e" stroke-width="2" stroke-dasharray="8 6">
+    <g fill="#141d24" stroke="#e99459" stroke-width="2">
       <rect x="420" y="290" width="160" height="60" rx="10"/>
       <rect x="610" y="290" width="160" height="60" rx="10"/>
       <rect x="800" y="290" width="160" height="60" rx="10"/>
@@ -25,7 +25,7 @@
       <text x="880" y="180">Rust</text>
       <text x="1070" y="180">C#</text>
     </g>
-    <g text-anchor="middle" font-size="24" font-weight="600" fill="#8a97a3">
+    <g text-anchor="middle" font-size="24" font-weight="600">
       <text x="500" y="329">Java</text>
       <text x="690" y="329">JavaScript</text>
       <text x="880" y="329">Python</text>
@@ -35,8 +35,8 @@
       <path d="M370 225 H1070 M500 207 V225 M690 207 V225 M880 207 V225 M1070 207 V225"/>
       <path d="m380 216 -10 9 10 9 M491 216 l9 -9 9 9 M681 216 l9 -9 9 9 M871 216 l9 -9 9 9 M1061 216 l9 -9 9 9"/>
     </g>
-    <path d="M370 266 H1070 M500 266 V284 M690 266 V284 M880 266 V284 M1070 266 V284" fill="none" stroke="#5c6b78" stroke-width="3" stroke-linecap="round" stroke-dasharray="8 8"/>
-    <text x="48" y="408" font-size="20" fill="#bcc7d1">Selected calls verified in all eight directions · Java, JavaScript, Python and SQL planned</text>
-    <text x="48" y="444" font-size="20" fill="#bcc7d1">Scalar values · Borrowed buffers · Records · Owned resources</text>
+    <path d="M370 266 H1070 M500 266 V284 M690 266 V284 M880 266 V284 M1070 266 V284" fill="none" stroke="#e99459" stroke-width="3" stroke-linecap="round"/>
+    <text x="48" y="408" font-size="20" fill="#bcc7d1">C, C++, Rust and C#: both directions, including records and owned resources</text>
+    <text x="48" y="444" font-size="20" fill="#bcc7d1">Java, JavaScript and Python: scalars and spans, ahead-of-time. SQL: SQLite and a local stand-in.</text>
   </g>
 </svg>

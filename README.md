@@ -6,7 +6,7 @@
 
 I'm building Crust, an experimental native systems language with C-style syntax
 and `.cru` source files. The goal is a general-purpose language that works well
-with existing C, C++, Rust and C# libraries.
+with existing C, C++, Rust, C#, Java, JavaScript and Python libraries.
 
 This is the public development journal: what works, what has been checked, and
 what still needs work. **Windows x64 is the supported target.** Implementation
@@ -22,24 +22,32 @@ Verified on Windows x64 for selected subsets:
 
 - **Native programs and libraries:** ahead-of-time compilation by default, with
   optional JIT execution.
-- **C, C++, Rust and C# interoperability** in both directions.
+- **C, C++, Rust and C# interoperability** in both directions, including
+  records and owned resources.
+- **Java, JavaScript and Python interoperability** in both directions for
+  scalars and spans, ahead-of-time only.
 - **Modern language features:** type inference for generic calls, generic
   methods, overloading, closures, borrowed data in user types, interface
   objects, user-defined destructors, compile-time constants, C-compatible
-  data layouts, conditional expressions, tuples, for-each loops and checked
-  string formatting.
+  data layouts, conditional expressions, tuples, for-each loops, checked
+  string formatting, hygienic macros and async file and TCP operations.
 - **Windows Hypervisor Platform access** for running small virtual machines
   from Crust programs.
 - **Owned data and reusable libraries:** records, generics, collections, UTF-8
-  text, formatting, JSON, files, clocks and TCP.
+  text, formatting, JSON, files, clocks, TCP, hash maps, UDP, processes,
+  environment access and HTTP.
+- **SQL:** embedded SQLite, compile-time checked queries, SQL-callable Crust
+  functions, and a PostgreSQL client checked against a local stand-in.
+- **A local package registry** with exact versions.
 - **Concurrency:** threads, shared ownership, atomics, locks, channels and
   native callbacks.
 - **Processing libraries:** filtering, phase discrimination and error-correcting
   codes.
-- **Developer tools:** a formatter, a language server and editor integration.
+- **Developer tools:** a formatter, a language server with hover, references,
+  rename and member completion, and editor integration.
 
 <p align="center">
-  <img src="assets/progress/crust-native-interfaces.svg" alt="Selected interfaces verified on Windows x64: Crust calls C, C++, Rust and C#, and each calls Crust. Java, JavaScript, Python and SQL are planned." width="720">
+  <img src="assets/progress/crust-native-interfaces.svg" alt="Selected interfaces verified on Windows x64. Crust calls C, C++, Rust and C#, and each calls Crust, including records and owned resources. Java, JavaScript and Python cover scalars and spans ahead-of-time. SQL access is verified for embedded SQLite and a local PostgreSQL stand-in." width="720">
 </p>
 
 These results cover limited subsets and environments. They do not establish
@@ -47,19 +55,16 @@ unrestricted library compatibility or a finished language.
 
 ## Latest checked progress
 
-**December 17, 2026:** Everyday conveniences (shorthand operators, conditional
-expressions, tuples, for-each loops and checked string formatting) verified on
-Windows x64.
+**December 18, 2026:** Java, JavaScript and Python interoperability verified
+on Windows x64 for scalars, spans, failures and cleanup, ahead-of-time only.
 See the [progress journal](PROGRESS.md) for dated milestones.
 
 ## What's next
 
-Next come declarative macros and async I/O, a broader standard library with
-SQL database access and compile-time checked queries, richer tooling, more
-platforms, and Java, JavaScript and Python interoperability.
-Performance work resumes after these features land. Live radio hardware has
-not started, and a public release remains a separate later step. See the [roadmap](ROADMAP.md). No
-release date is announced.
+Next come incremental builds, a verified debugger session and other operating
+systems. The performance target is still open. Live radio hardware has not
+started, and a public release remains a separate later step. See the
+[roadmap](ROADMAP.md). No release date is announced.
 
 ## SDR: The Works v3
 

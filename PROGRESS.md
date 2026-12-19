@@ -4,6 +4,14 @@ Dated milestones, newest first. Implementation, detailed technical
 descriptions, evidence and binaries remain private. Earlier Fedora results
 are historical: Linux support was withdrawn on October 31, 2026.
 
+- **December 18, 2026** — Java, JavaScript and Python interoperability verified on Windows x64 for scalars, spans, failures and cleanup, ahead-of-time only
+- **December 18, 2026** — Editor hover, references, rename and member completion verified on Windows
+- **December 18, 2026** — Local package registry with exact versions verified on Windows
+- **December 18, 2026** — Compile-time checked SQL queries and SQL-callable Crust functions verified on Windows
+- **December 18, 2026** — SQL database access verified on Windows for embedded SQLite and a PostgreSQL client against a local stand-in
+- **December 18, 2026** — UDP, process spawning, environment access and HTTP verified on Windows
+- **December 18, 2026** — Hash maps and a JSON document model verified on Windows
+- **December 18, 2026** — Async TCP verified on Windows
 - **December 18, 2026** — Hygienic and exported macros verified on Windows: pattern cases, fragments, repetitions, hygiene and cross-module calls
 - **December 18, 2026** — Async task core and file I/O implemented on Windows: async functions, tasks, fiber executor, cooperative cancellation and completion-port file operations; acceptance tests pass, async TCP planned
 - **December 17, 2026** — Everyday conveniences verified on Windows: shorthand operators, conditional expressions, tuples, for-each loops and checked string formatting
