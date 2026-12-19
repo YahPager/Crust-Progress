@@ -37,8 +37,8 @@ Verified on Windows x64 for selected subsets:
   text, formatting, JSON, files, clocks, TCP, hash maps, UDP, processes,
   environment access and HTTP.
 - **SQL:** embedded SQLite, compile-time checked queries, Crust scalar,
-  aggregate and table functions called from SQLite, and a PostgreSQL client
-  checked against a local stand-in.
+  aggregate and table functions called from SQLite and from a live local
+  PostgreSQL server, and a PostgreSQL client checked against a local stand-in.
 - **A local package registry** with exact versions.
 - **Concurrency:** threads, shared ownership, atomics, locks, channels and
   native callbacks.
@@ -56,9 +56,9 @@ unrestricted library compatibility or a finished language.
 
 ## Latest checked progress
 
-**December 19, 2026:** Incremental builds verified on Windows x64: after a
-one-module edit, unoptimized rebuilds reuse unchanged work and match a clean
-build byte for byte.
+**December 19, 2026:** PostgreSQL calling Crust verified on Windows x64:
+scalar, text, aggregate and set-returning functions from a Crust library run
+inside a live local PostgreSQL server.
 See the [progress journal](PROGRESS.md) for dated milestones.
 
 ## What's next
