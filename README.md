@@ -48,7 +48,7 @@ Verified on Windows x64 for selected subsets:
   rename and member completion, and editor integration.
 
 <p align="center">
-  <img src="assets/progress/crust-native-interfaces.svg" alt="Selected interfaces verified on Windows x64. Crust calls C, C++, Rust and C#, and each calls Crust, including records and owned resources. Java, JavaScript and Python cover scalars and spans ahead-of-time. SQL access is verified for embedded SQLite and a local PostgreSQL stand-in." width="720">
+  <img src="assets/progress/crust-native-interfaces.svg" alt="Selected interfaces verified on Windows x64. Crust calls C, C++, Rust and C#, and each calls Crust, including records and owned resources. Java, JavaScript and Python call Crust and are called by it for scalars and spans, ahead-of-time. TypeScript is planned. SQL connects to Crust only, in both directions." width="720">
 </p>
 
 These results cover limited subsets and environments. They do not establish
