@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="520" viewBox="0 0 1200 520" role="img" aria-labelledby="title description">
   <title id="title">Crust and other languages</title>
-  <desc id="description">Selected interfaces are verified in both directions between Crust and C, C++, Rust and C# on Windows x64, including records and owned resources. Java, JavaScript and Python are verified in both directions for scalars and spans, ahead-of-time only. TypeScript is planned. SQL connects to Crust only, in both directions: Crust queries embedded SQLite and a local PostgreSQL stand-in, and SQLite and a local PostgreSQL server call Crust functions. This is a capability diagram, not a performance comparison.</desc>
+  <desc id="description">Selected interfaces are verified in both directions between Crust and C, C++, Rust and C# on Windows x64, including records and owned resources. Java, JavaScript and Python are verified in both directions for scalars and spans, ahead-of-time only. TypeScript declarations for JavaScript-hosted libraries are verified. SQL connects to Crust only, in both directions: Crust queries embedded SQLite and a local PostgreSQL stand-in, and SQLite and a local PostgreSQL server call Crust functions. This is a capability diagram, not a performance comparison.</desc>
   <rect width="1200" height="520" rx="20" fill="#10171d"/>
   <g font-family="Segoe UI, Arial, sans-serif" fill="#f0f3f6">
     <text x="48" y="53" font-size="20" letter-spacing="2" fill="#e99459">LANGUAGE INTERFACES · WINDOWS X64</text>
@@ -16,7 +16,7 @@
       <rect x="420" y="320" width="160" height="60" rx="10"/>
       <rect x="610" y="320" width="160" height="60" rx="10"/>
       <rect x="800" y="320" width="160" height="60" rx="10"/>
-      <rect x="990" y="320" width="160" height="60" rx="10" stroke-dasharray="8 6"/>
+      <rect x="990" y="320" width="160" height="60" rx="10"/>
       <rect x="705" y="235" width="160" height="50" rx="25" fill="#122027" stroke="#6fb7c9"/>
     </g>
     <text x="198" y="274" text-anchor="middle" font-size="42" font-weight="600" fill="#f28a42">Crust</text>
@@ -31,7 +31,7 @@
       <text x="690" y="359">JavaScript</text>
       <text x="880" y="359">Python</text>
       <text x="1070" y="352">TypeScript</text>
-      <text x="1070" y="372" font-size="14" font-weight="400" fill="#bcc7d1">planned</text>
+      <text x="1070" y="372" font-size="14" font-weight="400" fill="#bcc7d1">declarations</text>
       <text x="785" y="268" fill="#9fd3e0">SQL</text>
     </g>
     <g fill="none" stroke="#f28a42" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
@@ -40,15 +40,15 @@
     </g>
     <g fill="none" stroke="#e99459" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
       <path d="M370 300 H880 M500 300 V313 M690 300 V313 M880 300 V313"/>
-      <path d="m380 291 -10 9 10 9 M491 304 l9 9 9 -9 M681 304 l9 9 9 -9 M871 304 l9 9 9 -9"/>
-      <path d="M880 300 H1070 V313" stroke-dasharray="6 7"/>
+      <path d="m380 291 -10 9 10 9 M491 304 l9 9 9 -9 M681 304 l9 9 9 -9 M871 304 l9 9 9 -9 M1061 304 l9 9 9 -9"/>
+      <path d="M880 300 H1070 V313"/>
     </g>
     <g fill="none" stroke="#6fb7c9" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
       <path d="M370 260 H698"/>
       <path d="m380 251 -10 9 10 9 M688 251 l10 9 -10 9"/>
     </g>
     <text x="48" y="430" font-size="20" fill="#bcc7d1">C, C++, Rust and C#: both directions, including records and owned resources</text>
-    <text x="48" y="462" font-size="20" fill="#bcc7d1">Java, JavaScript and Python: both directions, scalars and spans, ahead-of-time. TypeScript: planned.</text>
+    <text x="48" y="462" font-size="20" fill="#bcc7d1">Java, JavaScript and Python: both directions, scalars and spans, ahead-of-time. TypeScript: declarations.</text>
     <text x="48" y="494" font-size="20" fill="#bcc7d1">SQL: with Crust only. Crust queries databases; SQLite and PostgreSQL call Crust functions.</text>
   </g>
 </svg>
