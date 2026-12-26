@@ -60,13 +60,14 @@ unrestricted library compatibility or a finished language.
 
 **December 25, 2026:** TypeScript declarations for JavaScript-hosted Crust
 libraries verified on Windows x64. Rebuilds also reuse unchanged C and C++
-objects and still match a clean build byte for byte.
+objects and still match a clean build byte for byte. The SDRTW v1 receiver held
+steady reception on live radio hardware for 85 minutes.
 See the [progress journal](PROGRESS.md) for dated milestones.
 
 ## What's next
 
 Next come a verified debugger session and other operating systems. The
-performance target is still open. Live radio hardware has not started, and a
+performance target is still open. Longer live-radio runs continue, and a
 public release remains a separate later step. See the
 [roadmap](ROADMAP.md). No release date is announced.
 
@@ -81,8 +82,10 @@ general-purpose development stays independent of the receiver.
 
 The unreleased v1 receiver is being rebuilt from scratch in Crust on Windows x64,
 using v3 as the behavioral reference. Its signal processing and error correction
-are written in Crust and verified offline on synthetic signals. Framing, voice,
-hardware and live-radio testing are not done yet.
+are written in Crust and verified offline on synthetic signals. It now runs on
+live radio hardware: on December 25, 2026 it held steady digital control-channel
+reception for 85 minutes while following and recording calls. Longer runs of this
+build and wider voice checks are still to come.
 
 ## Measured comparisons across languages
 
