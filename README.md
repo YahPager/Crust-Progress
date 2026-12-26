@@ -26,6 +26,8 @@ Verified on Windows x64 for selected subsets:
   records and owned resources.
 - **Java, JavaScript and Python interoperability** in both directions for
   scalars and spans, ahead-of-time only.
+- **TypeScript declarations** for JavaScript-hosted libraries, verified on
+  Windows x64.
 - **Modern language features:** type inference for generic calls, generic
   methods, overloading, closures, borrowed data in user types, interface
   objects, user-defined destructors, compile-time constants, C-compatible
@@ -48,7 +50,7 @@ Verified on Windows x64 for selected subsets:
   rename and member completion, and editor integration.
 
 <p align="center">
-  <img src="assets/progress/crust-native-interfaces.svg" alt="Selected interfaces verified on Windows x64. Crust calls C, C++, Rust and C#, and each calls Crust, including records and owned resources. Java, JavaScript and Python call Crust and are called by it for scalars and spans, ahead-of-time. TypeScript is planned. SQL connects to Crust only, in both directions." width="720">
+  <img src="assets/progress/crust-native-interfaces.svg" alt="Selected interfaces verified on Windows x64. Crust calls C, C++, Rust and C#, and each calls Crust, including records and owned resources. Java, JavaScript and Python call Crust and are called by it for scalars and spans, ahead-of-time. TypeScript declarations for JavaScript-hosted libraries are verified. SQL connects to Crust only, in both directions." width="720">
 </p>
 
 These results cover limited subsets and environments. They do not establish
@@ -56,9 +58,9 @@ unrestricted library compatibility or a finished language.
 
 ## Latest checked progress
 
-**December 19, 2026:** PostgreSQL calling Crust verified on Windows x64:
-scalar, text, aggregate and set-returning functions from a Crust library run
-inside a live local PostgreSQL server.
+**December 25, 2026:** TypeScript declarations for JavaScript-hosted Crust
+libraries verified on Windows x64. Rebuilds also reuse unchanged C and C++
+objects and still match a clean build byte for byte.
 See the [progress journal](PROGRESS.md) for dated milestones.
 
 ## What's next

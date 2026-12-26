@@ -4,6 +4,8 @@ Dated milestones, newest first. Implementation, detailed technical
 descriptions, evidence and binaries remain private. Earlier Fedora results
 are historical: Linux support was withdrawn on October 31, 2026.
 
+- **December 25, 2026** — TypeScript declarations for JavaScript-hosted Crust libraries verified on Windows x64
+- **December 25, 2026** — Rebuilds on Windows x64 reuse unchanged C and C++ objects and still match a clean build byte for byte
 - **December 19, 2026** — SDRTW v1 signal processing and error correction written in Crust and verified offline on synthetic signals; not yet tested on live radio
 - **December 19, 2026** — SDRTW v1 started as a fresh Crust build on Windows x64: project, build and test gates verified; no receiver function yet
 - **December 19, 2026** — PostgreSQL calling Crust verified on Windows x64 against a live local server
