@@ -46,6 +46,10 @@ compiler or library behavior.
 | Everyday conveniences | Shorthand assignment and increment operators, conditional expressions, tuples, for-each loops and checked string formatting | Verified on Windows x64 in AOT/JIT with unoptimized and optimized output |
 | Macros and async I/O | Hygienic declarative macros and asynchronous functions | Macros, async core, file I/O and TCP verified on Windows x64 in AOT and JIT, with unoptimized and optimized output |
 | Tooling and platforms | Richer editor support, debugging, additional operating systems and processors, a package registry and incremental builds | Editor hover, references, rename and member completion verified. A local exact-version package registry verified on Windows x64. Incremental unoptimized rebuilds verified on Windows x64, including reuse of unchanged C and C++ objects. A debugger step-and-inspect of one Windows x64 fixture verified. Other operating systems remain planned |
+| Developer feedback | Structured errors, automatic fixes, declaration search, declared outside access, random-input tests, benchmarks, profiles and lint warnings | Selected subset verified on Windows x64 |
+| Checkable proofs | Prove that selected functions cannot stop on an error, with a small separate checker; automatic data layout | Planned |
+| Generated conversions | JSON and command-line code generated from data declarations | Planned |
+| Web pages | Crust programs in the browser through WebAssembly | Planned |
 | Compiler robustness and stability | Continuous fuzzing, a versioned language specification and a compatibility policy | Interpreter checkpoint verified on Windows x64 for an accepted subset. Specification and broader checks remain planned |
 | Windows host projects | Separate explicit host-target locks and build outputs | Windows x64 verified; Linux support removed |
 | General-purpose standard library | Collections, UTF-8 text, formatting, bounded JSON, files, clocks and synchronous TCP | Selected Windows subset verified, including hash maps, a JSON document, UDP, processes, environment access and HTTP |

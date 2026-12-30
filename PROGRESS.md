@@ -4,6 +4,9 @@ Dated milestones, newest first. Implementation, detailed technical
 descriptions, evidence and binaries remain private. Earlier Fedora results
 are historical: Linux support was withdrawn on October 31, 2026.
 
+- **December 30, 2026** — Several syntax errors reported per check, automatic fixes with a preview, and declaration search verified on Windows x64
+- **December 30, 2026** — Functions can declare the outside services they use, with in-memory files and a fixed clock for tests, verified on Windows x64
+- **December 30, 2026** — Random-input tests that shrink a failure and can replay it, plus benchmark, profile and lint commands, verified on Windows x64
 - **December 27, 2026** — A debugger stepped through a Windows x64 program and inspected a parameter and a local
 - **December 27, 2026** — Reference interpreter checkpoint verified on Windows x64 for its accepted subset, including checked cleanup reports and a bounded concurrency run
 - **December 25, 2026** — SDRTW v1, written in Crust, ran on live radio hardware on Windows x64: 85 minutes of steady digital control-channel reception, with calls followed and recorded; longer runs of this build and wider voice checks remain

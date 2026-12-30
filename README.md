@@ -38,6 +38,8 @@ Verified on Windows x64 for selected subsets:
 - **Owned data and reusable libraries:** records, generics, collections, UTF-8
   text, formatting, JSON, files, clocks, TCP, hash maps, UDP, processes,
   environment access and HTTP.
+- **Developer tools:** structured errors, automatic fixes, declaration search,
+  random-input tests, benchmarks, profiles and lint warnings.
 - **SQL:** embedded SQLite, compile-time checked queries, Crust scalar,
   aggregate and table functions called from SQLite and from a live local
   PostgreSQL server, and a PostgreSQL client checked against a local stand-in.
@@ -58,15 +60,19 @@ unrestricted library compatibility or a finished language.
 
 ## Latest checked progress
 
-**December 25, 2026:** TypeScript declarations for JavaScript-hosted Crust
-libraries verified on Windows x64. Rebuilds also reuse unchanged C and C++
-objects and still match a clean build byte for byte. The SDRTW v1 receiver held
-steady reception on live radio hardware for 85 minutes.
+**December 30, 2026:** Crust now helps people and coding agents find and fix
+mistakes sooner. Checks report several syntax errors at once and can apply safe
+fixes. Functions can declare which outside services they use. Tests can use
+in-memory files and a fixed clock, or try random inputs and shrink a failure to
+a smaller case. Benchmark, profile and lint commands were added. All are checked
+on Windows x64 with the affected tests; a full test run has not been completed.
 See the [progress journal](PROGRESS.md) for dated milestones.
 
 ## What's next
 
-Next come a verified debugger session and other operating systems. The
+Planned language work includes checkable proofs that selected functions cannot
+stop on an error, generated JSON and command-line code, and web
+pages through WebAssembly. None of these has started. The
 performance target is still open. Longer live-radio runs continue, and a
 public release remains a separate later step. See the
 [roadmap](ROADMAP.md). No release date is announced.
