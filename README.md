@@ -104,8 +104,9 @@ Also on December 31, 2026, three receivers sharing one radio recorded three call
 the same time: two dispatches, while the third receiver took other calls. That
 13-minute session kept 55 recordings with no lost samples. A crash when starting more
 than one receiver was fixed the same day, and recordings now carry the calling radio's
-ID when it arrives late. Heavy work on the same PC can still cost samples, and longer
-runs with several receivers and wider voice checks are still to come.
+ID when it arrives late. Heavy work on the same PC can still cost samples, and the
+start of some short transmissions appears to be cut off. Further checks come from
+everyday listening rather than more long test runs.
 
 ## Measured comparisons across languages
 
