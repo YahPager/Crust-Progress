@@ -47,7 +47,7 @@ compiler or library behavior.
 | Macros and async I/O | Hygienic declarative macros and asynchronous functions | Macros, async core, file I/O and TCP verified on Windows x64 in AOT and JIT, with unoptimized and optimized output |
 | Tooling and platforms | Richer editor support, debugging, additional operating systems and processors, a package registry and incremental builds | Editor hover, references, rename and member completion verified. A local exact-version package registry verified on Windows x64. Incremental unoptimized rebuilds verified on Windows x64, including reuse of unchanged C and C++ objects. A debugger step-and-inspect of one Windows x64 fixture verified. Other operating systems remain planned |
 | Developer feedback | Structured errors, automatic fixes, declaration search, declared outside access, random-input tests, benchmarks, profiles and lint warnings | Selected subset verified on Windows x64 |
-| Checkable proofs | Prove that selected functions cannot stop on an error, with a small separate checker; automatic data layout | Planned |
+| Checkable proofs | Prove that selected functions cannot stop on an error, with a small separate checker; automatic data layout | Selected subset verified on Windows x64 |
 | Generated conversions | JSON and command-line code generated from data declarations | Planned |
 | Web pages | Crust programs in the browser through WebAssembly | Planned |
 | Compiler robustness and stability | Continuous fuzzing, a versioned language specification and a compatibility policy | Interpreter checkpoint verified on Windows x64 for an accepted subset. Specification and broader checks remain planned |

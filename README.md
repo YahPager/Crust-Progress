@@ -60,6 +60,14 @@ unrestricted library compatibility or a finished language.
 
 ## Latest checked progress
 
+**December 31, 2026:** Crust can now prove that selected functions cannot stop on
+an error such as an overflow or a bad index. The compiler can also write down why
+it accepted a program, and a small separate program checks those reasons, including
+that nothing is used after it is gone. Native code is trusted rather than checked,
+and running out of memory is not covered. Some records also take less memory. All
+are checked on Windows x64 with the affected tests; a full test run has not been
+completed.
+
 **December 31, 2026:** Fixed a crash that could happen when a program started a
 thread with a large amount of data. Some programs with large arrays or records
 also build much faster. Both are checked on Windows x64 with the affected tests.
@@ -74,11 +82,9 @@ See the [progress journal](PROGRESS.md) for dated milestones.
 
 ## What's next
 
-Planned language work includes checkable proofs that selected functions cannot
-stop on an error, generated JSON and command-line code, and web
-pages through WebAssembly. None of these has started. The
-performance target is still open. Longer live-radio runs continue, and a
-public release remains a separate later step. See the
+Planned language work includes generated JSON and command-line code, and web
+pages through WebAssembly. Neither has started. The performance target is still
+open. Longer live-radio runs continue, and a public release remains a separate later step. See the
 [roadmap](ROADMAP.md). No release date is announced.
 
 ## SDR: The Works v3
