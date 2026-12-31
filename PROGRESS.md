@@ -4,6 +4,7 @@ Dated milestones, newest first. Implementation, detailed technical
 descriptions, evidence and binaries remain private. Earlier Fedora results
 are historical: Linux support was withdrawn on October 31, 2026.
 
+- **December 31, 2026** — SDRTW v1 recorded three calls at once with three receivers sharing one radio on Windows x64: 55 recordings in 13 minutes, no lost samples
 - **December 31, 2026** — SDRTW v1 completed its four live radio test stages (L0–L3) on Windows x64: the last passed on its second run, with one receiver, 4 hours, no lost samples and 4 of 281 call attempts failed; L2 was accepted by the owner rather than scored
 - **December 31, 2026** — Fixed a crash when starting a thread with a large amount of data, and slow builds of large arrays, verified on Windows x64
 - **December 30, 2026** — Several syntax errors reported per check, automatic fixes with a preview, and declaration search verified on Windows x64

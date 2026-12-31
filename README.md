@@ -97,8 +97,14 @@ live radio hardware: on December 25, 2026 it held steady digital control-channel
 reception for 85 minutes while following and recording calls. On December 31, 2026
 it completed its four live test stages (L0–L3). The last passed on its second run:
 4 hours with one receiver, no lost samples, and 4 of 281 call attempts failed. One
-stage, L2, was accepted by the owner rather than scored. Live checks with several
-receivers and wider voice checks are still to come.
+stage, L2, was accepted by the owner rather than scored; a scored run of it is next.
+
+Also on December 31, 2026, three receivers sharing one radio recorded three calls at
+the same time: two dispatches, while the third receiver took other calls. That
+13-minute session kept 55 recordings with no lost samples. A crash when starting more
+than one receiver was fixed the same day, and recordings now carry the calling radio's
+ID when it arrives late. Heavy work on the same PC can still cost samples, and longer
+runs with several receivers and wider voice checks are still to come.
 
 ## Measured comparisons across languages
 
