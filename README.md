@@ -95,9 +95,10 @@ using v3 as the behavioral reference. Its signal processing and error correction
 are written in Crust and verified offline on synthetic signals. It now runs on
 live radio hardware: on December 25, 2026 it held steady digital control-channel
 reception for 85 minutes while following and recording calls. On December 31, 2026
-it completed its four live test stages (L0–L3). The last passed on its second run:
-4 hours with one receiver, no lost samples, and 4 of 281 call attempts failed. One
-stage, L2, was accepted by the owner rather than scored; a scored run of it is next.
+it completed its four live test stages (L0–L3). L3 passed on its second run:
+4 hours with one receiver, no lost samples, and 4 of 281 call attempts failed. L2
+then passed a scored run of the same length: no lost samples, and 70 of 562 call
+attempts failed (12.5%, against a limit of 15%).
 
 Also on December 31, 2026, three receivers sharing one radio recorded three calls at
 the same time: two dispatches, while the third receiver took other calls. That
