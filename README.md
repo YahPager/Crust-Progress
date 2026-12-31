@@ -94,8 +94,11 @@ The unreleased v1 receiver is being rebuilt from scratch in Crust on Windows x64
 using v3 as the behavioral reference. Its signal processing and error correction
 are written in Crust and verified offline on synthetic signals. It now runs on
 live radio hardware: on December 25, 2026 it held steady digital control-channel
-reception for 85 minutes while following and recording calls. Longer runs of this
-build and wider voice checks are still to come.
+reception for 85 minutes while following and recording calls. On December 31, 2026
+it completed its four live test stages (L0–L3). The last passed on its second run:
+4 hours with one receiver, no lost samples, and 4 of 281 call attempts failed. One
+stage, L2, was accepted by the owner rather than scored. Live checks with several
+receivers and wider voice checks are still to come.
 
 ## Measured comparisons across languages
 
