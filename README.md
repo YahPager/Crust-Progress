@@ -60,6 +60,10 @@ unrestricted library compatibility or a finished language.
 
 ## Latest checked progress
 
+**December 31, 2026:** Fixed a crash that could happen when a program started a
+thread with a large amount of data. Some programs with large arrays or records
+also build much faster. Both are checked on Windows x64 with the affected tests.
+
 **December 30, 2026:** Crust now helps people and coding agents find and fix
 mistakes sooner. Checks report several syntax errors at once and can apply safe
 fixes. Functions can declare which outside services they use. Tests can use

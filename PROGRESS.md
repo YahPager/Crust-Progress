@@ -4,6 +4,7 @@ Dated milestones, newest first. Implementation, detailed technical
 descriptions, evidence and binaries remain private. Earlier Fedora results
 are historical: Linux support was withdrawn on October 31, 2026.
 
+- **December 31, 2026** — Fixed a crash when starting a thread with a large amount of data, and slow builds of large arrays, verified on Windows x64
 - **December 30, 2026** — Several syntax errors reported per check, automatic fixes with a preview, and declaration search verified on Windows x64
 - **December 30, 2026** — Functions can declare the outside services they use, with in-memory files and a fixed clock for tests, verified on Windows x64
 - **December 30, 2026** — Random-input tests that shrink a failure and can replay it, plus benchmark, profile and lint commands, verified on Windows x64
