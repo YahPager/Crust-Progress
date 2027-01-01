@@ -114,6 +114,14 @@ ID when it arrives late. Heavy work on the same PC can still cost samples, and t
 start of some short transmissions appears to be cut off. Further checks come from
 everyday listening rather than more long test runs.
 
+After the L2 run, a bug behind 37 of its 70 failed attempts was fixed: the receiver
+could wait on a channel it had not tuned. An optional 5-second stay after each call
+was added, as a scanner has. An hour on a Phase 1 site and an hour on a Phase 2 site
+then showed no lost samples and no tune without a signal, and the dispatch calls
+checked were recorded whole, with their tones. The newest feature lists the fire and
+EMS tone-outs heard in calls and lets users name them; the app ships with no names.
+It passes its tests and was run over earlier recordings, but has not been used live.
+
 ## Measured comparisons across languages
 
 The published benchmark results are mixed. Several workloads remain behind C.

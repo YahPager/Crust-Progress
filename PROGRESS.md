@@ -6,6 +6,8 @@ are historical: Linux support was withdrawn on October 31, 2026.
 
 - **December 31, 2026** — Selected functions can be proven unable to stop on an error, and a separate program checks the compiler's stated reasons, verified on Windows x64
 - **December 31, 2026** — Automatic data layout uses less memory for some records, verified on Windows x64
+- **December 31, 2026** — SDRTW v1 can list fire and EMS tone-outs heard in calls, with names the user adds: tested on Windows x64 and run over earlier recordings, not yet used live
+- **December 31, 2026** — SDRTW v1 fixed the bug behind 37 of the 70 failed attempts in its L2 run and added an optional 5-second stay after a call: an hour on each of two live sites on Windows x64 with no lost samples
 - **December 31, 2026** — SDRTW v1 passed a scored run of live test stage L2 on Windows x64: one receiver, 4 hours, no lost samples and 70 of 562 call attempts failed (12.5%, limit 15%)
 - **December 31, 2026** — SDRTW v1 recorded three calls at once with three receivers sharing one radio on Windows x64: 55 recordings in 13 minutes, no lost samples
 - **December 31, 2026** — SDRTW v1 completed its four live radio test stages (L0–L3) on Windows x64: the last passed on its second run, with one receiver, 4 hours, no lost samples and 4 of 281 call attempts failed; L2 was accepted by the owner rather than scored
