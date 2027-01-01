@@ -4,6 +4,7 @@ Dated milestones, newest first. Implementation, detailed technical
 descriptions, evidence and binaries remain private. Earlier Fedora results
 are historical: Linux support was withdrawn on October 31, 2026.
 
+- **January 1, 2027** — SDRTW v1 can even out quiet and loud talkers on the speaker and in playback, leaving saved recordings unchanged, on Windows x64; heard live on one P25 Phase 2 site. Its Crust voice decoder has now also run live on a Phase 1 site
 - **January 1, 2027** — SDRTW v1 decodes P25 and DMR voice in Crust, with a port of the BLIP25 decoder that matched the Rust original on every tested sample on Windows x64; heard live on one P25 Phase 2 site so far
 - **January 1, 2027** — SDRTW v1, with names kept per radio site and recordings that keep their length, ran live for 1.6 hours with three receivers on Windows x64: 6 tone-out pages listed, all matching their recordings, no lost samples
 - **January 1, 2027** — SDRTW v1 listed 50 of 51 tone-out pages in a 4.5-hour live run with three receivers on Windows x64; one 2-second stall lost samples. Names are now kept per radio site, and recordings keep their length when speech cannot be read: both tested, not used live at the time

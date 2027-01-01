@@ -131,8 +131,14 @@ that was its one Rust library, [BLIP25](https://github.com/OpenBLIP25/blip25-voc
 (MIT); the Crust decoder is a port of it. In tests every sample matched BLIP25's, on its
 own speech samples and on made frames, clean and damaged. It takes about 20% longer than
 the Rust version: roughly 10 microseconds for each 20-millisecond frame. It has run live
-on one P25 Phase 2 site, where calls sounded normal. Phase 1 and DMR voice have not been
-heard live with it yet.
+on one P25 Phase 2 site, where calls sounded normal. Later that day it also
+ran on a Phase 1 site and on a Phase 2 site from another radio maker, and dispatch tones
+were found on both. DMR voice has not been heard live with it yet.
+
+An optional gain control now brings quiet talkers up and loud ones down on the speaker
+and when a recording is played in the app. Saved recordings keep the original sound: in a
+test, they were the same byte for byte with it on or off. It has been heard live on one
+Phase 2 site.
 
 ## Measured comparisons across languages
 
