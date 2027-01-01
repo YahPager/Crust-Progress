@@ -126,6 +126,14 @@ their recordings, with no lost samples. That run did not show whether the fix sa
 page like the missed one. Playing a page now continues into the dispatcher's voice when
 a system sends the two separately; this is tested on recordings, not yet used live.
 
+Since January 1, 2027 the receiver also decodes P25 and DMR voice in Crust. Until then
+that was its one Rust library, [BLIP25](https://github.com/OpenBLIP25/blip25-vocoder)
+(MIT); the Crust decoder is a port of it. In tests every sample matched BLIP25's, on its
+own speech samples and on made frames, clean and damaged. It takes about 20% longer than
+the Rust version: roughly 10 microseconds for each 20-millisecond frame. It has run live
+on one P25 Phase 2 site, where calls sounded normal. Phase 1 and DMR voice have not been
+heard live with it yet.
+
 ## Measured comparisons across languages
 
 The published benchmark results are mixed. Several workloads remain behind C.
