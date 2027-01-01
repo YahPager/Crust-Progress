@@ -4,6 +4,7 @@ Dated milestones, newest first. Implementation, detailed technical
 descriptions, evidence and binaries remain private. Earlier Fedora results
 are historical: Linux support was withdrawn on October 31, 2026.
 
+- **January 1, 2027** — SDRTW v1 listed 50 of 51 tone-out pages in a 4.5-hour live run with three receivers on Windows x64; one 2-second stall lost samples. Names are now kept per radio site, and recordings keep their length when speech cannot be read: both tested, not yet used live
 - **December 31, 2026** — Selected functions can be proven unable to stop on an error, and a separate program checks the compiler's stated reasons, verified on Windows x64
 - **December 31, 2026** — Automatic data layout uses less memory for some records, verified on Windows x64
 - **December 31, 2026** — SDRTW v1 can list fire and EMS tone-outs heard in calls, with names the user adds: tested on Windows x64 and run over earlier recordings, not yet used live

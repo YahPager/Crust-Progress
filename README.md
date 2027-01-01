@@ -120,7 +120,8 @@ was added, as a scanner has. An hour on a Phase 1 site and an hour on a Phase 2 
 then showed no lost samples and no tune without a signal, and the dispatch calls
 checked were recorded whole, with their tones. The newest feature lists the fire and
 EMS tone-outs heard in calls and lets users name them; the app ships with no names.
-It passes its tests and was run over earlier recordings, but has not been used live.
+In a 4.5-hour live run it listed 50 of 51 pages. The fix for the missed one passes
+its tests but has not been used live.
 
 ## Measured comparisons across languages
 
